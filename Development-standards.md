@@ -26,8 +26,8 @@
 > **Complete the checklists**.
 	- **Rebase** the pull request
 5. Use this form of [git karma](https://karma-runner.github.io/6.4/dev/git-commit-msg.html):
-	> [!IMPORTANT]
-	> Use a preterit action verb for the description 
+> [!IMPORTANT]
+> Use a preterit action verb for the description 
 	- *Feature*: `feat(scope): description`
 	- *Fix*: `fix(scope): description`
 	- *Refactor*: `ref(scope): description`
