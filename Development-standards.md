@@ -15,14 +15,14 @@
 	- **Rebase** `dev` -> *`current_branch`*
 	- **Fix** potential conflicts
 	- **Create Pull Request** *`current_branch`* -> `dev`
-> [!MANDATORY]
+> [!WARNING]
 > **Complete the checklists**.
 	- **Rebase** the pull request
 4. Before merging into `main`:
 	- **Rebase** `main` -> `dev`
 	- **Fix** potential conflicts
 	- **Create Pull Request** *`dev`* -> `main`
-> [!MANDATORY]
+> [!WARNING]
 > **Complete the checklists**.
 	- **Rebase** the pull request
 5. Use this form of [git karma](https://karma-runner.github.io/6.4/dev/git-commit-msg.html):
