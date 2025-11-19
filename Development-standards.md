@@ -15,9 +15,9 @@
 	- **Rebase** `dev` -> *`current_branch`*
 	- **Fix** potential conflicts
 	- **Create Pull Request** *`current_branch`* -> `dev`
+	- **Rebase** the pull request
 > [!WARNING]
 > **Complete the checklists**.
-	- **Rebase** the pull request
 4. Before merging into `main`:
 	- **Rebase** `main` -> `dev`
 	- **Fix** potential conflicts
