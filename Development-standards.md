@@ -26,13 +26,13 @@
 > [!WARNING]
 > **Complete the checklists**.
 5. Use this form of [git karma](https://karma-runner.github.io/6.4/dev/git-commit-msg.html):
+	- **Feature**: `feat(scope): description`
+	- **Fix**: `fix(scope): description`
+	- **Refactor**: `ref(scope): description`
+	- **Fixing coding style**: `style(scope): description`
+	- **Example:**  `feat(server>protocol): Added new packet type`
 > [!IMPORTANT]
 > Use a preterit action verb for the description 
-	- *Feature*: `feat(scope): description`
-	- *Fix*: `fix(scope): description`
-	- *Refactor*: `ref(scope): description`
-	- *Fixing coding style*: `style(scope): description`
-	- **Example:**  `feat(server>protocol): Added new packet type`
 6. Specify whole scope in the commit message (ex: `server>ecs>player`)
 7. For `main`, **PR** must be reviewed by at least 1 member
 8. **Releases** must be validated by all members
