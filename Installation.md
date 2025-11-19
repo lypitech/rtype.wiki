@@ -1,14 +1,44 @@
 # Cloning
 
 ```bash
-git clone git@github.com:lypitech/rtype.git
+git clone --recurse-submodules https://github.com/lypitech/rtype.git
+cd rtype
 ```
 
 # Build
+
+---
+### Preamble
 This project uses **CMake** as its build system.
+Make sure to have it installed.
+This project uses [`conan`](https://conan.io/downloads) as its build system.
+You can read how to setup `conan` in [docs/setup_conan.md](/docs/setup_conan.md).
+
+> [!NOTE]
+> On certain Linux environment, you may need additional dependencies for building.
+> If conan returns an error, run this command:
+> ```sh
+> sudo dnf install -y \
+libxcb-devel libfontenc-devel libXaw-devel libXcomposite-devel \
+libXdmcp-devel libXtst-devel libxkbfile-devel libXres-devel \
+libXScrnSaver-devel xcb-util-wm-devel xcb-util-image-devel \
+xcb-util-keysyms-devel xcb-util-renderutil-devel libXdamage-devel \
+libXxf86vm-devel libXv-devel xcb-util-devel libuuid-devel \
+xcb-util-cursor-devel
+> ```
+
+---
 
 ### Build & Run
-```bash
+
+Setup the **conan** environment:
+
+```sh
+conan install . --output-folder=build --build=missing
+```
+
+
+```sh
 # Configure and generate build files
 cmake -B build
 
