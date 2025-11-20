@@ -5,6 +5,12 @@ git clone --recurse-submodules https://github.com/lypitech/rtype.git
 cd rtype
 ```
 
+### Config your git
+*This makes your git trigger our `pre-commit` hook*
+```sh
+git config core.hooksPath .githooks
+```
+
 # Build
 
 ---
