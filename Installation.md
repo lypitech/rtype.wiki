@@ -1,7 +1,7 @@
 # Cloning
 
 ```bash
-git clone --recurse-submodules https://github.com/lypitech/rtype.git
+git clone --recurse-submodules git@github.com:lypitech/rtype.git
 cd rtype
 ```
 
@@ -21,7 +21,7 @@ This project uses [`conan`](https://conan.io/downloads) as its build system.
 You can read how to setup `conan` in [docs/setup_conan.md](/docs/setup_conan.md).
 
 > [!NOTE]
-> On certain Linux environment, you may need additional dependencies for building.
+> On certain Linux environment (Red Hat), you may need additional dependencies for building.
 > If conan returns an error, run this command:
 > ```sh
 > sudo dnf install -y \
@@ -40,7 +40,7 @@ xcb-util-cursor-devel
 Setup the **conan** environment:
 
 ```sh
-conan install . --output-folder=build --build=missing
+conan install . --output-folder=build/ --build=missing -s compiler.cppstd=23
 ```
 
 
