@@ -5,7 +5,7 @@
 
 ## VCS Workflow
 
-> [!IMPORANT]
+> [!IMPORTANT]
 > Make sure you ran this command before making any commit.
 > ```
 > git config core.hooksPath .githooks
