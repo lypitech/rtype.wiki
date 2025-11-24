@@ -61,7 +61,7 @@
 		  - The client must handle the packet
 		  - *Anything possibly useful*
 		  ```
-		- **Then follow the pre-submission checklist**\
+		- **Then follow the pre-submission checklist**
 		- **title**: Send `Hi`
 		- **description**: Create a `Hi` Packet sender in the server side
 		- **additional context**: 
