@@ -3,6 +3,13 @@
 - Use `kebab-case` for branch names.
 - Follow the [Google C++ guidlines](https://google.github.io/styleguide/cppguide.html "https://google.github.io/styleguide/cppguide.html")
 
+> [!NOTE]
+> There is a shell binary to check for errors before commiting.
+> `folder_name` must be the name of the folder to check the files in.
+> ```sh
+> ./checker {folder_name}
+> ```
+
 ## VCS Workflow
 
 > [!IMPORTANT]
