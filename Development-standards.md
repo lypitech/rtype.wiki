@@ -5,6 +5,12 @@
 
 ## VCS Workflow
 
+> [!IMPORANT]
+> Make sure you ran this command before making any commit.
+> ```
+> git config core.hooksPath .githooks
+> ```
+
 1. Create a new branch starting from `main` before altering code.
 2. Each branch must follow this format:
 	- `feat/scope`
