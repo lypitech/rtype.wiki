@@ -25,12 +25,12 @@ You can read how to setup `conan` in [docs/setup_conan.md](/docs/setup_conan.md)
 > If conan returns an error, run this command:
 > ```sh
 > sudo dnf install -y \
-libxcb-devel libfontenc-devel libXaw-devel libXcomposite-devel \
-libXdmcp-devel libXtst-devel libxkbfile-devel libXres-devel \
-libXScrnSaver-devel xcb-util-wm-devel xcb-util-image-devel \
-xcb-util-keysyms-devel xcb-util-renderutil-devel libXdamage-devel \
-libXxf86vm-devel libXv-devel xcb-util-devel libuuid-devel \
-xcb-util-cursor-devel
+> libxcb-devel libfontenc-devel libXaw-devel libXcomposite-devel \
+> libXdmcp-devel libXtst-devel libxkbfile-devel libXres-devel \
+> libXScrnSaver-devel xcb-util-wm-devel xcb-util-image-devel \
+> xcb-util-keysyms-devel xcb-util-renderutil-devel libXdamage-devel \
+> libXxf86vm-devel libXv-devel xcb-util-devel libuuid-devel \
+> xcb-util-cursor-devel
 > ```
 
 ---
