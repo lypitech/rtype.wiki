@@ -46,7 +46,8 @@ conan install . --output-folder=build/ --build=missing -s compiler.cppstd=23
 
 ```sh
 # Configure and generate build files
-cmake -B build
+cmake -B build            # For Makefile
+cmake -B build -G Ninja   # For Ninja
 
 # Compile the project
 cmake --build build
