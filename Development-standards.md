@@ -19,11 +19,17 @@
 > ```
 
 1. Create a new branch starting from `main` before altering code.
-2. Each branch must follow this format:
-	- `feat/scope`
-	- `fix/scope`
-	- `ref/scope`
-	- `hotfix/id`
+2. Each branch must follow this format: `type/scope/details`
+	- `feat/scope/details`
+	- `fix/scope/details`
+	- `ref/scope/details`
+	- `hotfix/id/details`
+> [!NOTE]
+> Here are some branch name examples :
+> |        Branch Name       |  Type  |    Scope   |    Details    |
+> |--------------------------|--------|------------|---------------|
+> | `feat/lib/rtnt/packet`   | `feat` | `lib/rtnt` | `packet`      |
+> | `fix/server/cli-parsing` | `fix`  | `server`   | `cli-parsing` |
 3. Before updating `dev`:
 	- **Rebase** `dev` -> *`current_branch`*
 	- **Fix** potential conflicts
