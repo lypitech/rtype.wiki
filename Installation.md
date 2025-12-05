@@ -46,8 +46,13 @@ conan install . --output-folder=build/ --build=missing -s compiler.cppstd=23
 
 ```sh
 # Configure and generate build files
+# To compile unit tests for a specific library, add `-D<LIB_NAME>_BUILD_TESTS=ON`
+#   Libraries names are RTNT (Network), RTECS (ECS) and RTENG (Game Engine)
+#   For example: `cmake -B build -DRTNT_BUILD_TESTS=ON -DRTECS_BUILD_TESTS=ON` will generate build files for both Network and ECS library.
 cmake -B build            # For Makefile
 cmake -B build -G Ninja   # For Ninja
+
+cmake -B build -D<LIB_NAME>_BUILD_TESTS=ON 
 
 # Compile the project
 cmake --build build
