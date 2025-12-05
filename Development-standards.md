@@ -1,7 +1,51 @@
 
 ## Code Style
-- Use `kebab-case` for branch names.
-- Follow the [Google C++ guidlines](https://google.github.io/styleguide/cppguide.html "https://google.github.io/styleguide/cppguide.html")
+Follow the [Google C++ guidlines](https://google.github.io/styleguide/cppguide.html "https://google.github.io/styleguide/cppguide.html"). We brought some modifications to their code style guidlines.
+
+**Branch name** <br>
+Use `kebab-case` for branch names.
+
+<ins>Example:</ins>
+```diff
++ feat/server/packet-hello-world // OK
+- Feat/Server/PacketHelloWorld   // KO - The branch name is in PascalCase
+- feat/server/packet_hello_world // KO - The branch name is in snake_case
+```
+
+**Variable names** <br>
+The variable names are in camelCase.
+
+<ins>Example:</ins>
+```diff
++ int myVariable = 42;                         // OK
++ std::string anotherVariable = "Hello world"; // OK
+- int invalid_variable_name = -21;             // KO - The variable name is in snake_case
+```
+
+**Class attributes** <br>
+Class attributes must start with `_`.
+ 
+<ins>Example:</ins>
+```diff
+class MyClass {
+private:
++  int _myAttribute;  // OK
+-  int myAttribute;   // KO - The attribute does not start with _
+-  int myAttribute_;  // KO - The attriute ends with _
+}
+```
+
+**Method names** <br>
+The functions / methods name is in camelCase.
+
+__Example:__
+```diff
+class MyClass {
+public:
++  int fooBar();  // OK
+-  int bar_foo(); // KO - The method name is in snake_case
+}
+```
 
 > [!NOTE]
 > There is a shell binary to check for errors before commiting.
