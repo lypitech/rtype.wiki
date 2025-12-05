@@ -52,8 +52,6 @@ conan install . --output-folder=build/ --build=missing -s compiler.cppstd=23
 cmake -B build            # For Makefile
 cmake -B build -G Ninja   # For Ninja
 
-cmake -B build -D<LIB_NAME>_BUILD_TESTS=ON 
-
 # Compile the project
 cmake --build build
 
