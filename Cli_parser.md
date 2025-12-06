@@ -1,4 +1,4 @@
-A lightweight C++ library designed to simplify the parsing of command-line arguments (argc/argv). It allows you to easily check for flags and retrieve their associated values.
+A lightweight C++ library designed to simplify the parsing of command-line arguments (`argc`/`argv`). It allows you to easily check for flags and retrieve their associated values.
 
 # Features
 - **Flag Detection:** Check if a specific flag (e.g., `--help`, `-v`) exists.
