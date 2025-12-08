@@ -47,6 +47,30 @@ public:
 }
 ```
 
+**Brackets placement**
+
+For classes, functions, structures, and namespaces, use the [Allman](https://en.wikipedia.org/wiki/Indentation_style#Allman_style) style:
+```cpp
+namespace {
+
+class MyClass
+{
+    // ...
+}
+
+}
+```
+
+For the rest (if, for, while, etc.), use [K&R](https://en.wikipedia.org/wiki/Indentation_style#K&R) style:
+```cpp
+void foo()
+{
+    if (true) {
+        // ...
+    }
+}
+```
+
 > [!NOTE]
 > There is a shell binary to check for errors before commiting.
 > `folder_name` must be the name of the folder to check the files in.
