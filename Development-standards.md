@@ -75,8 +75,9 @@ void foo()
 > There is a shell binary to check for errors before commiting.
 > `folder_name` must be the name of the folder to check the files in.
 > ```sh
-> ./checker {folder_name}
+> ./checker.sh {folder_name}
 > ```
+> use `-h` for usage.
 
 ## VCS Workflow
 
