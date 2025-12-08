@@ -79,6 +79,9 @@ void foo()
 > ```
 > use `-h` for usage.
 
+> [!IMPORTANT]
+> Library `include` folder header should only contain the user-dedicated header files.
+
 ## VCS Workflow
 
 > [!IMPORTANT]
