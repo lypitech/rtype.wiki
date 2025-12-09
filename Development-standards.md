@@ -2,6 +2,8 @@
 ## Code Style
 Follow the [Google C++ guidlines](https://google.github.io/styleguide/cppguide.html "https://google.github.io/styleguide/cppguide.html"). We brought some modifications to their code style guidlines.
 
+You can find the `.clang-format` file at the root of the repository.
+
 **Branch name** <br>
 Use `kebab-case` for branch names.
 
@@ -49,25 +51,25 @@ public:
 
 **Brackets placement**
 
-For classes, functions, structures, and namespaces, use the [Allman](https://en.wikipedia.org/wiki/Indentation_style#Allman_style) style:
+For classes, functions, structures, use the [Allman](https://en.wikipedia.org/wiki/Indentation_style#Allman_style) style:
 ```cpp
-namespace {
-
 class MyClass
 {
     // ...
-}
-
 }
 ```
 
 For the rest (if, for, while, etc.), use [K&R](https://en.wikipedia.org/wiki/Indentation_style#K&R) style:
 ```cpp
+namespace {
+
 void foo()
 {
     if (true) {
         // ...
     }
+}
+
 }
 ```
 
@@ -80,7 +82,7 @@ void foo()
 > use `-h` for usage.
 
 > [!IMPORTANT]
-> Library `include` folder header should only contain the user-dedicated header files.
+> Library `include` folder header should only contain the user-dedicated header files and the files that said headers need.
 
 ## VCS Workflow
 
@@ -90,7 +92,7 @@ void foo()
 > git config core.hooksPath .githooks
 > ```
 
-1. Create a new branch starting from `main` before altering code.
+1. Create a new branch starting from `dev` before altering code.
 2. Each branch must follow this format: `type/scope/details`
 	- `feat/scope/details`
 	- `fix/scope/details`
@@ -108,14 +110,14 @@ void foo()
 	- **Create Pull Request** *`current_branch`* -> `dev`
 	- **Rebase** the pull request
 > [!WARNING]
-> **Complete the checklists**.
+> **Complete the template's checklists**.
 4. Before merging into `main`:
 	- **Rebase** `main` -> `dev`
 	- **Fix** potential conflicts
 	- **Create Pull Request** *`dev`* -> `main`
 	- **Rebase** the pull request
 > [!WARNING]
-> **Complete the checklists**.
+> **Complete the template's checklists**.
 5. Use this form of [git karma](https://karma-runner.github.io/6.4/dev/git-commit-msg.html):
 	- **Feature**: `feat(scope): description`
 	- **Fix**: `fix(scope): description`
@@ -125,7 +127,7 @@ void foo()
 > [!IMPORTANT]
 > Use a preterit action verb for the description 
 6. Specify whole scope in the commit message (ex: `server>ecs>player`)
-7. For `main`, **PR** must be reviewed by at least 1 member
+7. For `main` and `dev`, **PR** must be reviewed by at least 1 member
 8. **Releases** must be validated by all members
 9. Create **Releases**
 10. Create **Issues** and **sub-issues** for features
