@@ -42,27 +42,27 @@ These enums must be consistent across Client and Server.
 |`SHOOT`|$2^4$|`0x10`|16|Trigger the primary weapon.|
 
 ```cpp
-typedef enum Input
+enum class Input
 {
-	NONE = 0,
-	UP = 1 << 0,
-	DOWN = 1 << 1,
-	LEFT = 1 << 2,
-	RIGHT = 1 << 3,
-	SHOOT = 1 << 4
+	kNone = 0,
+	kUp = 1 << 0,
+	kDown = 1 << 1,
+	kLeft = 1 << 2,
+	kRight = 1 << 3,
+	kShoot = 1 << 4
 };
 ```
 
-|**State Name**|**Bit Position**|**Hex Value**|**Decimal Value**|**Description**|
-|---|---|---|---|---|
-|`GAME_OVER`|$2^0$|`0x01`|1|The game is lost.|
-|`GAME_START`|$2^1$|`0x02`|2|The game is starting.|
+| **State Name** | **Bit Position** | **Hex Value** | **Decimal Value** | **Description**       |
+| -------------- | ---------------- | ------------- | ----------------- | --------------------- |
+| `GAME_OVER`    | $2^0$            | `0x01`        | 1                 | The game is lost.     |
+| `GAME_START`   | $2^1$            | `0x02`        | 2                 | The game is starting. |
 
 ```cpp
-typedef enum GameState
+enum class GameState
 {
-	GAME_OVER = 1 << 0,
-	GAME_START = 1 << 1,
+	kGameOver = 1 << 0,
+	kGameStart = 1 << 1,
 };
 ```
 
