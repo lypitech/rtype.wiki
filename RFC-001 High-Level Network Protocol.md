@@ -54,24 +54,26 @@ enum class Input
 	kShoot = 1 << 4
 };
 
-}   // game
+}   // namespace game
 ```
 
-| **State Name** | **Bit Position** | **Hex Value** | **Decimal Value** | **Description**       |
-| -------------- | ---------------- | ------------- | ----------------- | --------------------- |
-| `GAME_OVER`    | $2^0$            | `0x01`        | 1                 | The game is lost.     |
-| `GAME_START`   | $2^1$            | `0x02`        | 2                 | The game is starting. |
+| **State Name** | **Value** | **Description**        |
+| -------------- | --------- | ---------------------- |
+| `GAME_OVER`    | 1         | The stage is lost.     |
+| `GAME_START`   | 2         | The stage is starting. |
+| `GAME_END`     | 3         | The stage is complete  |
 
 ```cpp
 namespace game {
 
 enum class State
 {
-	kGameOver = 1 << 0,
-	kGameStart = 1 << 1,
+	kGameOver = 1,
+	kGameStart = 2,
+	kGameEnd = 3,
 };
 
-}   // game
+}   // namespace game
 ```
 
 **Packet Types (OpCodes)** Identify the payload type.
@@ -97,11 +99,11 @@ enum class State
 | `0x150`    | **JOIN_ACK**            | `kReliable`   | Response to `C2S_JOIN`.                               | 1. `id`(`uint32_t`)<br>2. `status`(`uint8_t`)                                                                   | The assigned id of the player and the state of the request.    |
 | `0x151`    | **PLAYER_JOIN**         | `kReliable`   | When a player joined the lobby.                       | 1. `id`(`uint32_t`)<br>2. `team`(`uint8_t`)<br>3. `status`(`uint8_t`)                                           | The id of the arrived ship, team and status of the new player. |
 | `0x152`    | **SPAWN**               | `kUnreliable` | When a new entity is created (Player, Enemy, Bullet). | 1. `object`(`Entity`)                                                                                           | The new entity to create.                                      |
-| `0x153`    | **DESTROY**             | `kUnreliable` | When an entity is removed.                            | 1. `entity_id`(`uint32_t`)<br>2. `points_earned`(`uint32_t`)                                                    | ID of the dead entity and earned points.                       |
+| `0x153`    | **DESTROY**             | `kUnreliable` | When an entity is removed.                            | 1. `entity_id`(`uint32_t`)<br>2. `points_earned`(`uint16_t`)                                                    | ID of the dead entity and earned points.                       |
 | `0x154`    | **UPDATE_ENTITY_STATE** | `kReliable`   | When an entity changes state.                         | 1. `id`(`uint32_t`)<br>2. `state`(`uint8_t`)                                                                    | ID of the entity and new state.                                |
-| `0x155`    | **UPDATE_POSITION**     | `kUnreliable` | Every network tick (~60 times/sec).                   | 1. `id`(`uint32_t`)<br>2. `x`(`uint32_t`)<br>3. `y`(`uint32_t`)<br>4. `v_x`(`uint32_t`)<br>5. `v_y`(`uint32_t`) | Id, position and velocity(for **Dead Reckoning**)              |
+| `0x155`    | **UPDATE_POSITION**     | `kUnreliable` | Every network tick (~60 times/sec).                   | 1. `id`(`uint32_t`)<br>2. `x`(`uint16_t`)<br>3. `y`(`uint16_t`)<br>4. `v_x`(`uint16_t`)<br>5. `v_y`(`uint16_t`) | Id, position and velocity(for **Dead Reckoning**)              |
 | `0x156`    | **UPDATE_HEALTH**       | `kUnreliable` | On health change.                                     | 1. `id`(`uint32_t`)<br>2. `hp`(`uint32_t`)                                                                      | ID and hp of the entity.                                       |
-| `0x157`    | **UPDATE_GAME_STATE**   | `kReliable`   | On state change.                                      | 1. `state`(`uint16_t`)                                                                                          | The current state of the game                                  |
+| `0x157`    | **UPDATE_GAME_STATE**   | `kReliable`   | On state change.                                      | 1. `state`(`uint8_t`)                                                                                           | The current state of the game                                  |
 | `0x158`    | **WORLD_INIT**          | `kReliable`   | On game join or start.                                | 1. `stage`(`uint16_t`)<br> 2. size(`uint32_t`)<br>3. entities(`[Entity]`)                                       | The list of all the present entities to render                 |
 
 
