@@ -42,6 +42,8 @@ These enums must be consistent across Client and Server.
 |`SHOOT`|$2^4$|`0x10`|16|Trigger the primary weapon.|
 
 ```cpp
+namespace game {
+
 enum class Input
 {
 	kNone = 0,
@@ -51,6 +53,8 @@ enum class Input
 	kRight = 1 << 3,
 	kShoot = 1 << 4
 };
+
+}   // game
 ```
 
 | **State Name** | **Bit Position** | **Hex Value** | **Decimal Value** | **Description**       |
@@ -59,11 +63,15 @@ enum class Input
 | `GAME_START`   | $2^1$            | `0x02`        | 2                 | The game is starting. |
 
 ```cpp
-enum class GameState
+namespace game {
+
+enum class State
 {
 	kGameOver = 1 << 0,
 	kGameStart = 1 << 1,
 };
+
+}   // game
 ```
 
 **Packet Types (OpCodes)** Identify the payload type.
