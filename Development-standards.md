@@ -30,7 +30,7 @@ Class attributes must start with `_`.
 <ins>Example:</ins>
 ```diff
 class MyClass {
-private:
+  private:
 +  int _myAttribute;  // OK
 -  int myAttribute;   // KO - The attribute does not start with _
 -  int myAttribute_;  // KO - The attriute ends with _
@@ -43,7 +43,7 @@ The functions / methods name is in camelCase.
 __Example:__
 ```diff
 class MyClass {
-public:
+  public:
 +  int fooBar();  // OK
 -  int bar_foo(); // KO - The method name is in snake_case
 }
