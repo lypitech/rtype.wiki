@@ -130,7 +130,7 @@ void foo()
 7. For `main` and `dev`, **PR** must be reviewed by at least 1 member
 8. **Releases** must be validated by all members
 9. Create **Releases**
-10. Create **Issues** and **sub-issues** for features
+10. Create **Issues** and **sub-issues** for features with the follow title format : `type(scope): Description` *(where the scope is such as rtecs, rtnt, rteng, client, server, wiki, ...)*
 
 **Example:**
 > [!NOTE]
