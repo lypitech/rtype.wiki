@@ -42,7 +42,7 @@ You can read how to setup `conan` in [docs/setup_conan.md](/docs/setup_conan.md)
 Setup the **conan** environment:
 
 ```sh
-conan install . --output-folder=build/ --build=missing -s compiler.cppstd=23 build_type=Release
+conan install . --output-folder=build/ --build=missing -s compiler.cppstd=23 -s build_type=Release
 ```
 
 Build both the **server** and **client** binaries.
