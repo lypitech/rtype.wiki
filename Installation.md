@@ -56,7 +56,7 @@ cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release  # For Ninja
 
 # Compile the project
 # The `--parallel` flag is for faster build but not mandatory
-cmake --build build --parallel
+cmake --build build --config Release --parallel
 
 # Move the resulting binary to the project root
 mv build/Client/r-type_client .
